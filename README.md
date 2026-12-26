@@ -132,15 +132,14 @@ for treatment-response prediction.
 | Research | Journal | Year |
 |---|---|---|
 | [Quantitative PSMA PET Parameters as Prognostic Biomarkers in Patients with Metastatic Prostate Cancer Receiving Taxane-based Chemotherapy](https://doi.org/10.1148/rycan.259040) | Radiology: Imaging Cancer | 2026 |
-| [Foundation Models and Multimodal Learning for Medical Data with Applications in Oncology](https://doi.org/10.1007/s10278-026-02319-x) | Journal of Imaging Informatics in Medicine | 2026 |
-| [Evaluation of Myocardial Blood Flow Using 18F-Flurpiridaz PET](https://doi.org/10.1007/s11886-026-02439-4) | Current Cardiology Reports | 2026 |
+| [Evaluation of Myocardial Blood Flow Using ¹⁸F-flurpiridaz PET: Established Applications with Pharmacologic Stress and Roadmap for Exercise Stress Implementation](https://link.springer.com/article/10.1007/s11886-026-02439-4) | Current Cardiology Reports | 2026 |
 | [Prostate Cancer Imaging Beyond PSMA](https://doi.org/10.3390/diagnostics15212737) | Diagnostics | 2025 |
-| [Circadian Rhythm Biomarker from Wearable Device Data and Antidepressant Treatment Response](https://doi.org/10.1038/s41746-023-00827-6) | npj Digital Medicine | 2023 |
+| [Circadian Rhythm Biomarker from Wearable Device Data Is Related to Concurrent Antidepressant Treatment Response](https://www.nature.com/articles/s41746-023-00827-6) | npj Digital Medicine | 2023 |
 | [Gradient Boosting Decision-Tree-Based Algorithm with Neuroimaging for Personalized Treatment in Depression](https://doi.org/10.1016/j.neuri.2022.100110) | Neuroscience Informatics | 2022 |
 
 <p align="center">
 <a href="https://www.ncbi.nlm.nih.gov/myncbi/farzana.ali.1/bibliography/public">
-<img src="https://img.shields.io/badge/View_All_Publications-PubMed-12344A?style=for-the-badge&logo=pubmed&logoColor=white" />
+<img src="https://img.shields.io/badge/View_All_Publications-PubMed-12344A?style=for-the-badge&logo=pubmed&logoColor=white" alt="View all publications on PubMed" />
 </a>
 </p>
 
