@@ -215,9 +215,21 @@ Quantitative Image Analysis
 
 ## GitHub Activity
 
+## GitHub Activity
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FarzanaZAli&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FarzanaZAli&theme=tokyonight"
+  alt="Programming languages by repository"
+  width="48%"
+/>
+
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=FarzanaZAli&theme=tokyonight"
+  alt="Programming languages by commit activity"
+  width="48%"
+/>
 
 </div>
 
