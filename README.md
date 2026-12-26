@@ -214,8 +214,6 @@ Quantitative Image Analysis
 
 ## GitHub Activity
 
-## GitHub Activity
-
 <div align="center">
 
 <img
