@@ -131,8 +131,8 @@ for treatment-response prediction.
 
 | Research | Journal | Year |
 |---|---|---|
-| [Quantitative PSMA PET Parameters as Prognostic Biomarkers in Patients with Metastatic Prostate Cancer Receiving Taxane-based Chemotherapy](https://doi.org/10.1148/rycan.259040) | Radiology: Imaging Cancer | 2026 |
-| [Evaluation of Myocardial Blood Flow Using ¹⁸F-flurpiridaz PET: Established Applications with Pharmacologic Stress and Roadmap for Exercise Stress Implementation](https://link.springer.com/article/10.1007/s11886-026-02439-4) | Current Cardiology Reports | 2026 |
+| [Amyloid PET and Blood Biomarkers for Monitoring Anti-Amyloid Immunotherapy in Alzheimer’s Disease](https://doi.org/10.3390/jdad3040052) | Journal of Dementia and Alzheimer's Disease | 2026 |
+| [Evaluation of Myocardial Blood Flow Using ¹⁸F-flurpiridaz PET: Established Applications with Pharmacologic Stress and Roadmap for Exercise Stress](https://link.springer.com/article/10.1007/s11886-026-02439-4) | Current Cardiology Reports | 2026 |
 | [Prostate Cancer Imaging Beyond PSMA](https://doi.org/10.3390/diagnostics15212737) | Diagnostics | 2025 |
 | [Circadian Rhythm Biomarker from Wearable Device Data Is Related to Concurrent Antidepressant Treatment Response](https://www.nature.com/articles/s41746-023-00827-6) | npj Digital Medicine | 2023 |
 | [Gradient Boosting Decision-Tree-Based Algorithm with Neuroimaging for Personalized Treatment in Depression](https://doi.org/10.1016/j.neuri.2022.100110) | Neuroscience Informatics | 2022 |
