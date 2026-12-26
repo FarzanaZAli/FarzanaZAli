@@ -22,9 +22,6 @@
 <a href="https://www.ncbi.nlm.nih.gov/myncbi/farzana.ali.1/bibliography/public">
 <img src="https://img.shields.io/badge/PubMed-Publications-326599?style=flat-square&logo=pubmed&logoColor=white" />
 </a>
-<a href="mailto:farzanazali@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-14283F?style=flat-square&logo=gmail&logoColor=white" />
-</a>
 </p>
 
 </div>
@@ -248,9 +245,6 @@ Quantitative Image Analysis
 <img src="https://img.shields.io/badge/Personal_Website-14283F?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
-<a href="mailto:farzanazali@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-087E8B?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
 
 </div>
 
