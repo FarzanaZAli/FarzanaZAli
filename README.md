@@ -16,12 +16,14 @@
 </p>
 
 <p>
-<a href="https://orcid.org/0000-0001-7111-5268">
-<img src="https://img.shields.io/badge/ORCID-Research_Profile-A6CE39?style=flat-square&logo=orcid&logoColor=white" />
-</a>
-<a href="https://www.ncbi.nlm.nih.gov/myncbi/farzana.ali.1/bibliography/public">
-<img src="https://img.shields.io/badge/PubMed-Publications-326599?style=flat-square&logo=pubmed&logoColor=white" />
-</a>
+<p align="center">
+  <a href="https://orcid.org/0000-0001-7111-5268">
+    <strong>ORCID</strong>
+  </a>
+  &nbsp; · &nbsp;
+  <a href="https://www.ncbi.nlm.nih.gov/myncbi/farzana.ali.1/bibliography/public">
+    <strong>PUBLICATIONS ON PUBMED</strong>
+  </a>
 </p>
 
 </div>
